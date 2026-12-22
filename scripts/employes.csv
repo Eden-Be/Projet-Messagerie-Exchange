@@ -1,0 +1,13 @@
+﻿Prenom,Nom,Alias,Service,Fonction,OU,Base
+Nadia,Benali,nadia.benali,Direction,Directrice générale,Direction,DB-Direction
+Marc,Rossi,marc.rossi,Direction,Directeur administratif et financier,Direction,DB-Direction
+Claire,Fontaine,claire.fontaine,Commercial,Responsable commerciale,Commercial,DB-Personnel
+Thomas,Girard,thomas.girard,Commercial,Commercial,Commercial,DB-Personnel
+Sonia,Moreau,sonia.moreau,Commercial,Commerciale,Commercial,DB-Personnel
+Yanis,Chevalier,yanis.chevalier,Commercial,Assistant commercial,Commercial,DB-Personnel
+Karim,Haddad,karim.haddad,Exploitation,Chef d'exploitation,Exploitation,DB-Personnel
+Julie,Lambert,julie.lambert,Exploitation,Planificatrice,Exploitation,DB-Personnel
+Antoine,Mercier,antoine.mercier,Exploitation,Planificateur,Exploitation,DB-Personnel
+Sarah,Roux,sarah.roux,Exploitation,Agente de quai,Exploitation,DB-Personnel
+Lucas,Blanc,lucas.blanc,Exploitation,Agent de quai,Exploitation,DB-Personnel
+Emma,Faure,emma.faure,Exploitation,Assistante d'exploitation,Exploitation,DB-Personnel
